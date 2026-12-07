@@ -23,7 +23,7 @@ The following requirements are needed by this module:
 
 - <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) (>= 1.9)
 
-- <a name="requirement_aws"></a> [aws](#requirement\_aws) (~> 5.0)
+- <a name="requirement_aws"></a> [aws](#requirement\_aws) (5.100.0)
 
 ## Providers
 
@@ -151,7 +151,7 @@ Description: Root OU identifier — the implicit top-level OU under the org. Use
 
 The following resources are used by this module:
 
-- [aws_organizations_organization.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/organizations_organization) (resource)
+- [aws_organizations_organization.this](https://registry.terraform.io/providers/hashicorp/aws/5.100.0/docs/resources/organizations_organization) (resource)
 
 ## Usage
 
@@ -175,7 +175,7 @@ terraform {
   required_providers {
     aws = {
       source  = "hashicorp/aws"
-      version = "~> 5.0"
+      version = "5.100.0"
     }
   }
 }
